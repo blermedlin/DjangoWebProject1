@@ -1,0 +1,37 @@
+{% extends "app/layout.html" %}
+{% load static %}
+
+{% block content %}
+<div class="jumbotron">
+    <h1>Полезные ресурсы</h1>
+    <p class="lead">Откройте для себя культуру и гастрономию Чебоксар. Вот несколько проверенных мест, которые стоит посетить.</p>
+</div>
+
+<div class="row">
+    <div class="col-md-4" style="text-align: center; margin-bottom: 20px;">
+        <a href="https://suvaryrest.ru" target="_blank">
+            <img src="{% static 'app/content/logo1.png' %}" alt="Ресторан Сувар" style="max-height: 100px; margin-bottom: 15px;" />
+        </a>
+        <h3>Ресторан «Сувар»</h3>
+        <p>Национальная чувашская кухня в современном прочтении.</p>
+    </div>
+
+    <div class="col-md-4" style="text-align: center; margin-bottom: 20px;">
+        <a href="https://www.artmuseum.ru" target="_blank">
+
+            <img src="{% static 'app/content/logo2.png' %}" alt="Художественный музей" style="max-height: 100px; margin-bottom: 15px;" />
+        </a>
+        <h3>Художественный музей</h3>
+        <p>Крупнейший центр изобразительного искусства Чувашии.</p>
+    </div>
+
+    <div class="col-md-4" style="text-align: center; margin-bottom: 20px;">
+        <a href="https://volgaopera.ru" target="_blank">
+
+            <img src="{% static 'app/content/logo3.png' %}" alt="Театр оперы и балета" style="max-height: 100px; margin-bottom: 15px;" />
+        </a>
+        <h3>Театр оперы и балета</h3>
+        <p>Главная музыкальная сцена республики.</p>
+    </div>
+</div>
+{% endblock %}

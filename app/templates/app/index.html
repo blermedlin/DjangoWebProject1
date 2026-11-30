@@ -1,0 +1,85 @@
+{% extends "app/layout.html" %}
+{% load static %}
+
+{% block content %}
+
+<div id="myCarousel" class="carousel slide" data-ride="carousel" data-interval="2000">
+    <ol class="carousel-indicators">
+        <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+        <li data-target="#myCarousel" data-slide-to="1"></li>
+        <li data-target="#myCarousel" data-slide-to="2"></li>
+    </ol>
+
+    <!-- Слайды -->
+    <div class="carousel-inner" role="listbox">
+        <div class="item active">
+            <img src="{% static 'app/content/ban1.jpg' %}" alt="Первый слайд" class="img-responsive" />
+            <div class="carousel-caption" role="option">
+                <p>
+                    Добро пожаловать в Чебоксары!
+                    <a class="btn btn-default" href="{% url 'about' %}">Узнать больше</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="{% static 'app/content/ban2.jpg' %}" alt="Второй слайд" class="img-responsive" />
+            <div class="carousel-caption" role="option">
+                <p>
+                    Красоты Чебоксарского залива
+                    <a class="btn btn-default" href="{% url 'links' %}">Смотреть ресурсы</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="{% static 'app/content/ban3.jpeg' %}" alt="Третий слайд" class="img-responsive" />
+            <div class="carousel-caption" role="option">
+                <p>
+                    Читайте наш блог
+                    <a class="btn btn-default" href="{% url 'blog' %}">Перейти в блог</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <a class="left carousel-control" href="#myCarousel" role="button" data-slide="prev">
+        <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+        <span class="sr-only">Предыдущее</span>
+    </a>
+    <a class="right carousel-control" href="#myCarousel" role="button" data-slide="next">
+        <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+        <span class="sr-only">Следующее</span>
+    </a>
+</div>
+
+<!-- ВАШИ ОСТАЛЬНЫЕ БЛОКИ -->
+<div class="jumbotron">
+    <h2>Добро пожаловать в Чебоксары</h2>
+    <p class="lead">Узнайте больше о нашем городе, его истории и местах, которые стоит посетить</p>
+    <p><a href="/links/" class="btn btn-primary btn-large">Узнать больше &raquo;</a></p>
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+        <h2>Чебоксары </h2>
+        <p>
+            - столица Чувашской Республики. Город расположен на берегу Волги и известен своей богатой историей, красивой архитектурой и уникальной культурой. Это крупный научный, образовательный и культурный центр.
+        </p>
+    </div>
+    <div class="col-md-4">
+        <h2>Достопримечательности</h2>
+        <p>Среди главных достопримечательностей стоит выделить:</p>
+        <ul>
+            <li>Чебоксарский залив</li>
+            <li>Музей истории</li>
+            <li>Множество университетов</li>
+        </ul>
+    </div>
+    <div class="col-md-4">
+        <h2>Полезные ссылки</h2>
+        <p>Узнайте больше о культурной жизни города: театрах, ресторанах и художественных галереях.</p>
+        <p><a class="btn btn-default" href="/links/">Перейти &raquo;</a></p>
+    </div>
+</div>
+{% endblock %}

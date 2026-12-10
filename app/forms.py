@@ -6,6 +6,7 @@ from .models import Comment
 from .models import Blog
 
 from django import forms
+from django.core.exceptions import ValidationError  
 from django.contrib.auth.forms import AuthenticationForm
 from django.utils.translation import gettext_lazy as _
 
@@ -36,6 +37,13 @@ class PoolForm(forms.Form):
     email = forms.EmailField(label='Ваш e-mail', min_length=7)
     message = forms.CharField(label='Коротко о себе',
                               widget=forms.Textarea(attrs={'rows': 4, 'cols': 40}))
+    def clean_name(self):
+        name = self.cleaned_data.get('name')
+
+        if name and (name.startswith('ь') or name.startswith('Ь')):
+            raise ValidationError("Имя не может начинаться с мягкого знака!")
+            
+        return name
 
 class CommentForm(forms.ModelForm):
     class Meta:

@@ -10,45 +10,53 @@
         {% csrf_token %}
 
         <label for="{{ form.name.id_for_label }}">{{ form.name.label }}:</label>
-        {{ form.name }}<br><br>
+        {{ form.name }}
+        <span style="color: red;">{{ form.name.errors }}</span><br><br>
 
         <label for="{{ form.city.id_for_label }}">{{ form.city.label }}:</label>
-        {{ form.city }}<br><br>
+        {{ form.city }}
+        <span style="color: red;">{{ form.city.errors }}</span><br><br>
 
         <label for="{{ form.gender.id_for_label }}">{{ form.gender.label }}:</label>
-        {{ form.gender }}<br><br>
+        {{ form.gender }}
+        <span style="color: red;">{{ form.gender.errors }}</span><br><br>
 
         <label for="{{ form.job.id_for_label }}">{{ form.job.label }}:</label><br>
-        {{ form.job }}<br><br>
+        {{ form.job }}
+        <span style="color: red;">{{ form.job.errors }}</span><br><br>
 
         <label for="{{ form.internet.id_for_label }}">{{ form.internet.label }}:</label><br>
-        {{ form.internet }}<br><br>
+        {{ form.internet }}
+        <span style="color: red;">{{ form.internet.errors }}</span><br><br>
 
         <label for="{{ form.notice.id_for_label }}">{{ form.notice.label }}:</label>
-        {{ form.notice }}<br><br>
+        {{ form.notice }}
+        <span style="color: red;">{{ form.notice.errors }}</span><br><br>
 
         <label for="{{ form.email.id_for_label }}">{{ form.email.label }}:</label>
-        {{ form.email }}<br><br>
+        {{ form.email }}
+        <span style="color: red;">{{ form.email.errors }}</span><br><br>
 
         <label for="{{ form.message.id_for_label }}">{{ form.message.label }}:</label><br>
-        {{ form.message }}<br><br>
+        {{ form.message }}
+        <span style="color: red;">{{ form.message.errors }}</span><br><br>
 
         <input type="submit" value="Отправить" id="submit_btn">
     </form>
 </div>
 <script>
-    $(document).ready(function() {
-        $('#submit_btn').mouseover(function() {
-            $(this).css('color', 'red');
-        }).mouseout(function() {
-            $(this).css('color', ''); 
+        $(document).ready(function() {
+            $('#submit_btn').mouseover(function() {
+                $(this).css('color', 'red');
+            }).mouseout(function() {
+                $(this).css('color', '');
+            });
+            $('#id_name, #id_city, #id_job, #id_email, #id_message').focus(function() {
+                $(this).css('background-color', 'yellow');
+            }).blur(function() {
+                $(this).css('background-color', '');
+            });
         });
-        $('#id_name, #id_city, #id_job, #id_email, #id_message').focus(function() {
-            $(this).css('background-color', 'yellow'); 
-        }).blur(function() {
-            $(this).css('background-color', ''); 
-        });
-    });
 </script>
 {% else %}
 <br>

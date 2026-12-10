@@ -13,7 +13,7 @@ from django.db import models
 from .models import Blog
 
 from .models import Comment
-from .forms import CommentForm
+from .forms import PoolForm, CommentForm, BlogForm
 
 def home(request):
     """Renders the home page."""

@@ -24,6 +24,7 @@ urlpatterns = [
     path('blogpost/<int:parametr>/', views.blogpost, name='blogpost'),
     path('newpost/', views.newpost, name='newpost'),
     path('videopost/', views.videopost, name='videopost'),
+    path('new_index/', views.new_home, name='new_home'),
     path('login/',
          LoginView.as_view
          (

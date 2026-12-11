@@ -50,6 +50,7 @@
     <Folder Include="app\static\" />
     <Folder Include="app\static\app\" />
     <Folder Include="app\static\app\content\" />
+    <Folder Include="app\static\app\content\bs5\" />
     <Folder Include="app\static\app\fonts\" />
     <Folder Include="app\static\app\scripts\" />
     <Folder Include="app\templates\" />
@@ -60,6 +61,8 @@
     <Content Include="app\static\app\content\ban1.jpg" />
     <Content Include="app\static\app\content\ban2.jpg" />
     <Content Include="app\static\app\content\ban3.jpeg" />
+    <Content Include="app\static\app\content\bs5\bootstrap.bundle.min.js" />
+    <Content Include="app\static\app\content\bs5\bootstrap.min.css" />
     <Content Include="app\static\app\content\logo.png" />
     <Content Include="app\static\app\content\logo1.png" />
     <Content Include="app\static\app\content\logo2.png" />
@@ -68,6 +71,7 @@
     <Content Include="app\templates\app\blogpost.html" />
     <Content Include="app\templates\app\links.html" />
     <Content Include="app\templates\app\newpost.html" />
+    <Content Include="app\templates\app\new_index.html" />
     <Content Include="app\templates\app\pool.html" />
     <Content Include="app\templates\app\registration.html" />
     <Content Include="app\templates\app\videopost.html" />

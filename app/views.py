@@ -15,6 +15,18 @@ from .models import Blog
 from .models import Comment
 from .forms import PoolForm, CommentForm, BlogForm
 
+
+def new_home(request):
+    """Renders the new home page."""
+    assert isinstance(request, HttpRequest)
+    return render(
+        request,
+        'app/new_index.html',
+        {
+            'title': 'Новая главная',
+            'year': datetime.now().year,
+        }
+    )
 def home(request):
     """Renders the home page."""
     assert isinstance(request, HttpRequest)
